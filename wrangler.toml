@@ -1,0 +1,9 @@
+name = "king-insurance-mcp"
+main = "src/worker.ts"
+compatibility_date = "2025-10-28"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# Add your environment variables here if needed
+# Note: KING_API_BASE_URL, KING_CLIENT_ID, and KING_CLIENT_SECRET should be set as secrets
+# Use: wrangler secret put <SECRET_NAME>
